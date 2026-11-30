@@ -1,7 +1,8 @@
 .root{
     --background-image: url('../img/Casino_background.jpg'); 
-    --color-font-body: rgb(208, 211, 0);
+    --color-font-body: rgb(208, 211, 0); 
 }
+
 
 body{
     background-image: var(--background-image);
@@ -10,12 +11,20 @@ body{
     background-attachment: fixed;
 }
 
-#Intro{position: absolute; top: 50px; left: 25px; font-size: 24px;}
-#HowToPlay{position: absolute; top: 150px; left: 50px; font-size: 24px; cursor: pointer; opacity: 1; transition: opacity 0.3s ease;overflow-wrap: break-word;}
+#Intro{position: absolute; top: 50px; left: 10px; font-size: 20px; overflow-wrap: break-word;}
+#HowToPlay{position: absolute; top: 125px; left: 25px; font-size: 24px; cursor: pointer; opacity: 1; transition: opacity 0.3s ease; overflow-wrap: break-word;}
 #canvas{border: 3px solid black; display: block; margin: 0 auto; background-image: var(--background-image);}
 #coinDrop{border: 1px solid black; display: block; margin: 0 auto;}
 
 .score{
+    position: absolute;
+    top: 100px;
+    left: 1250px;
+    color: var(--color-font-body);
+    font-size: 24px;
+}
+
+.Cash{
     position: absolute;
     top: 50px;
     left: 1250px;
@@ -40,10 +49,7 @@ button{
 p{
     color: var(--color-font-body);
     position: absolute;
-    top: 150px;
-    left: 50px;
-    font-size: 24px;
-    white-space: nowrap;
+    font-size: 18px;
 }
 
 li{
